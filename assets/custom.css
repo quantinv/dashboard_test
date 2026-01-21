@@ -1,0 +1,13 @@
+/* Custom CSS for Quantitative Equity Dashboard */
+
+/* Add custom styles here as needed */
+
+/* Example: Make all dashboard titles consistent */
+h2 {
+    font-weight: 600;
+}
+
+/* Example: Add spacing to buttons */
+.btn {
+    margin-right: 0.5rem;
+}
